@@ -1,5 +1,11 @@
 # 변경 이력 (CHANGELOG)
 
+## 2026-11-30 — 기록 보충: 11-28 하단 단추 줄 정렬 커밋
+
+- 무엇: 11-28 20:19 커밋 `0eabd5b`가 기록 없이 들어가 있었다. 넓은 화면에서 하단 바 안쪽 폭이 본문보다 양옆 20px 넓었고, 380px 이하에서는 여백이 4px 어긋나 있어 폭과 좌우 여백만 본문에 맞췄다(pritamux/gridlines 정렬 점검, MIT © Pritam Paul). 색·구조 그대로. 이미 push·배포됨.
+- 관련 파일: `index.html`
+- 작업자: Grok Bot (은호당님 승인 '1부터 12까지 전부', 주간 점검 11-30 적용. 백업: `C:\Users\phlog\ai-audit\backups\20261130-1035-weekly\`)
+
 ## 2026-11-25 — libraries.dev 효과 적용 (eunho-fx)
 
 - 무엇: 은호당님 지시("libraries.dev 효과 컴포넌트 중 어울리는 것을 내 AI 페이지 전부에 적용"). libraries.dev 라이브러리(border-beam·thinking-orbs·liquid-gooey·metal-fx·img-fx)는 React 18 전용이라, 같은 효과를 React 없이 쓰는 공용 파일 eunho-fx 1.0(CSS+JS, gzip 약 10KB, thinking-orbs 엔진 MIT 포함)을 붙였다.
