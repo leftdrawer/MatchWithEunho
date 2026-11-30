@@ -28,6 +28,14 @@ Node.js 22 이상이 필요하다. 배포 비밀이나 Cloudflare 로그인은 �
 npm test
 ```
 
+설문 화면의 시각 회귀는 Playwright로 본다. 표지·동의·기본 정보·긴 예/아니오·리커트·긴 선택지·칩·결과 화면을
+360·390·430·768·1024 너비에서 찍어 `e2e/baselines/`와 비교한다. 라이트 테마와 `prefers-reduced-motion`으로 고정한다.
+기준 그림을 바꿀 때는 Linux에서 `npm run test:visual:update`를 실행한다. GitHub Actions의 `playwright` 잡이 같은 비교를 한다.
+
+```bash
+npm run test:visual
+```
+
 ## 설정
 
 `설치안내.md`의 1~4단계를 따라 워커·KV(`DB`)·`ADMIN_KEY` 시크릿을 설정하고,
