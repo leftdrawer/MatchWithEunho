@@ -1,5 +1,13 @@
 # 변경 이력 (CHANGELOG)
 
+## 2026-11-30 — 주요 화면 Playwright 시각 회귀
+
+- 무엇: 표지·동의·기본 정보·긴 예/아니오·리커트·긴 선택지·칩·결과 화면을 360·390·430·768·1024 너비에서 찍어 기준 그림과 비교한다. GitHub Actions `playwright` 잡이 `npm run test:visual`을 실행한다. 라이트 테마와 `prefers-reduced-motion`으로 고정하고, 가로 넘침·겹침·어절이 갈라지는 줄바꿈도 같이 본다. 360·390 표지에서 `BFI-10`이 붙임표 뒤에서 갈라지고 `외`가 줄 앞에 떨어져, 척도 이름과 `Wei 외 2007`·`Diener 외 1985`만 한 줄로 붙였다.
+- 왜: eunho-fx와 한국어 줄바꿈·하단 단추 정렬 이후 화면이 좁은 폰과 태블릿에서 어긋나도 테스트가 잡지 못했다.
+- 관련 파일: `index.html`, `e2e/screens.spec.js`, `e2e/baselines/`, `playwright.config.js`, `package.json`, `package-lock.json`, `.github/workflows/test.yml`, `README.md`, `.gitignore`
+- 작업자: Cursor Cloud Agent
+- 남은 일: 배포하지 않음. 기준 그림은 Linux Chromium 기준이다.
+
 ## 2026-11-30 — 기록 보충: 11-28 하단 단추 줄 정렬 커밋
 
 - 무엇: 11-28 20:19 커밋 `0eabd5b`가 기록 없이 들어가 있었다. 넓은 화면에서 하단 바 안쪽 폭이 본문보다 양옆 20px 넓었고, 380px 이하에서는 여백이 4px 어긋나 있어 폭과 좌우 여백만 본문에 맞췄다(pritamux/gridlines 정렬 점검, MIT © Pritam Paul). 색·구조 그대로. 이미 push·배포됨.

@@ -216,6 +216,7 @@ h1,h2,.gate .qq,.total,.bye .nick{
 .intro .host p.lead2{font-weight:var(--font-weight-semibold)}
 .intro .fine{color:var(--text-quiet);font-size:var(--text-body-size);line-height:var(--text-body-leading);margin:var(--spacing-8) 0 0}
 .intro .fine p{margin:0 0 var(--spacing-3)}
+.intro .fine .cite{white-space:nowrap}
 .consent{padding:var(--spacing-8) 0 0}
 .consent h2{margin-bottom:var(--spacing-5)}
 .consent p{color:var(--text-quiet);margin:0 0 var(--spacing-4)}
@@ -9315,7 +9316,7 @@ function score(a) {
         </div>
         <div class="fine">
           <p>${showLive ? '답하신 내용은 은호에게 전달됩니다. 중간에 그만두시면 거기까지만 남습니다.' : '답은 당신의 휴대전화 안에서만 계산됩니다. 그 어떤 서버로도 보내지 않습니다.'}</p>
-          <p>성격 문항은 최신 심리학 연구 내용에 기반하여 BFI-10(Rammstedt &amp; John 2007), ECR-S(Wei 외 2007), SWLS(Diener 외 1985) 등을 변형해서 옮긴 것들입니다.</p>
+          <p>성격 문항은 최신 심리학 연구 내용에 기반하여 <span class="cite">BFI-10</span>(Rammstedt &amp; John 2007), <span class="cite">ECR-S(Wei 외 2007)</span>, <span class="cite">SWLS(Diener 외 1985)</span> 등을 변형해서 옮긴 것들입니다.</p>
         </div>
       </div>`;
     if (p.kind === 'consent') return `
