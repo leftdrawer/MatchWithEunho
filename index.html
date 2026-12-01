@@ -100,6 +100,11 @@ html[data-astryx-theme="chocolate"]{
   --font-family-body:Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --font-family-heading:Fraunces, Pretendard, "Apple SD Gothic Neo", Georgia, serif;
   --font-family-code:var(--font-family-body);
+  /* 13px 미만 글자 없음: 보조 글자(리커트 양끝 말, 안내 글)를 12px → 13px */
+  --text-supporting-size:13px;
+  --font-size-2xs:13px;
+  --font-size-xs:13px;
+  --font-size-sm:13px;
   /* --color-text-secondary is 2.48:1 on the light card. Mix it toward primary until body text clears WCAG AA. Dark secondary already passes. */
   --text-quiet:light-dark(
     color-mix(in srgb, var(--color-text-secondary) 38%, var(--color-text-primary)),
