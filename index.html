@@ -68,7 +68,7 @@
     --radius-page:1.5rem;
     --radius-full:9999px;
     --duration-fast:125ms;
-    --duration-medium:300ms;
+    --duration-medium:240ms;
     --shadow-low:0 2px 4px #4a35200D, 0 4px 8px #4a35201A;
     --font-size-sm:0.75rem;
     --font-size-base:0.875rem;
@@ -96,9 +96,10 @@
 
 /* Korean faces sit after the named Astryx families and before generics. */
 html[data-astryx-theme="chocolate"]{
-  --font-family-body:"Albert Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", Pretendard, "Malgun Gothic", Roboto, Helvetica, Arial, sans-serif;
-  --font-family-heading:Fraunces, Georgia, "Times New Roman", "Apple SD Gothic Neo", Pretendard, Times, serif;
-  --font-family-code:"JetBrains Mono", "SF Mono", Monaco, Consolas, ui-monospace, monospace;
+  /* gemini-frontend-design(9차): 글꼴은 두 벌만. 본문·숫자 Pretendard, 큰 제목 Fraunces. 코드 칸도 본문 글꼴 + 고정폭 숫자. */
+  --font-family-body:Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-family-heading:Fraunces, Pretendard, "Apple SD Gothic Neo", Georgia, serif;
+  --font-family-code:var(--font-family-body);
   /* --color-text-secondary is 2.48:1 on the light card. Mix it toward primary until body text clears WCAG AA. Dark secondary already passes. */
   --text-quiet:light-dark(
     color-mix(in srgb, var(--color-text-secondary) 38%, var(--color-text-primary)),
@@ -370,7 +371,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{border-color:var
   min-height:var(--target-min);padding:var(--spacing-3) var(--spacing-5);cursor:pointer;
 }
 .code textarea{
-  height:4.5rem;margin-top:var(--spacing-3);font-family:var(--font-family-code);font-size:var(--text-supporting-size);
+  height:4.5rem;margin-top:var(--spacing-3);font-family:var(--font-family-code);font-variant-numeric:tabular-nums;font-size:var(--text-supporting-size);
   background:var(--color-background-card);color:var(--text-quiet);
 }
 .bye{padding:var(--spacing-8) 0 0;line-height:1.7}
