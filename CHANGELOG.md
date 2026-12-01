@@ -1,5 +1,14 @@
 # 변경 이력 (CHANGELOG)
 
+## 2026-12-01 — gemini-frontend-design 9차 글꼴 두 벌·보조 글자 13px
+
+- 무엇: google-gemini/demolab `gemini-frontend-design` 규칙(Apache-2.0). 글꼴을 Pretendard(본문)와 Fraunces(제목) 두 벌로 줄였다(Albert Sans·JetBrains Mono 제거, 결과 코드 칸은 본문 글꼴 + 고정폭 숫자). `--duration-medium` 300ms → 240ms. 리커트 양끝 말·안내 글 등 보조 글자 12px → 13px(`--text-supporting-size`, 2xs·xs·sm 13px).
+- 왜: 은호당님 지시(12-01, "제미나이 스킬을 바탕으로 모두 과감하게 적용해도 돼"). 문항·계산·저장·전송과 색은 그대로.
+- 커밋: `4a865f0`(글꼴), `bf64f4a`(보조 글자 13px), 기준 그림 `8b7aa48`…`450721b`(8회), `fca3358`·`4e31729`·`56cde9a`·`7875869`(각 CI run 결과물). PR #5 → `6037ab1`(12-01 20:01 KST 병합). CI 통과 run 46632049423·46632057962.
+- 배포: GitHub Pages(pages-build-deployment run 46632402373 성공). 공개 `index.html` 해시가 저장소와 같고, 표지 1440·390과 동의 화면 390을 공개 주소에서 확인했다. 응답 수집 워커(`worker.js`)는 바꾸지 않아 다시 배포하지 않았다.
+- 관련 파일: `index.html`, `e2e/baselines/`
+- 작업자: Grok Bot (백업: `C:\Users\phlog\ai-audit\backups\20261201-1825-round9b\`)
+
 ## 2026-11-30 — 주요 화면 Playwright 시각 회귀
 
 - 무엇: 표지·동의·기본 정보·긴 예/아니오·리커트·긴 선택지·칩·결과 화면을 360·390·430·768·1024 너비에서 찍어 기준 그림과 비교한다. GitHub Actions `playwright` 잡이 `npm run test:visual`을 실행한다. 라이트 테마와 `prefers-reduced-motion`으로 고정하고, 가로 넘침·겹침·어절이 갈라지는 줄바꿈도 같이 본다. 360·390 표지에서 `BFI-10`이 붙임표 뒤에서 갈라지고 `외`가 줄 앞에 떨어져, 척도 이름과 `Wei 외 2007`·`Diener 외 1985`만 한 줄로 붙였다.
