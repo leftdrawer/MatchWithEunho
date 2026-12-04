@@ -9677,7 +9677,6 @@ function score(a) {
   var FX = window.EunhoFX, stage = document.getElementById('stage'), bar = document.getElementById('bar');
   FX.auto({
     metal: '.intro h1, .bye .nick',                       // Liquid metal: 첫 제목과 마지막 닉네임에 금빛이 스친다
-    magnetic: '.bar button:not(.sub)',                    // Magnetic UI (마우스 화면만)
     custom: [
       ['.saju .pillars', function(el){ FX.develop(el, 1000); FX.beamOnce(el.closest('.saju') || el, 4200); }],   // 사주 궁합 기둥이 현상되듯
       ['.bye', function(el){ FX.develop(el, 1200); }]

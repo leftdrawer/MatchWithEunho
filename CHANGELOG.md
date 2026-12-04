@@ -1,5 +1,15 @@
 # 변경 이력 (CHANGELOG)
 
+## 2026-12-04 — 폰·태블릿 중심으로 커서 전용 장식 제거
+
+- 사용자 지시: 마우스 커서 반응 효과는 불필요하며 폰·태블릿을 더 많이 사용함.
+- EunhoFX 초기화에서 커서 추적 조명(light)·자석 이동(magnetic)의 해당 연결만 제거. 기본 버튼 상태·포커스, 터치/클릭·드래그, 숫자·선택·완료 효과 유지. 라이브러리 공통 API와 라이선스는 그대로.
+- 기존 Astryx 테마·색·폰트·배치를 유지하고 HIG의 터치·키보드 피드백도 유지.
+- 검증: 1440·1024·390px 초기/입력 화면과 일반 모션 PC에서 .fx-light 및 장식용 pointermove 등록 0, 페이지 오류·가로 넘침 0. 합성 로컬 화면에서 시작→동의 화면 전환 확인. 제출·채점 로직 미변경. 실제 신청 전송은 하지 않음.
+- 관련 파일: `index.html`, `DESIGN.md`, `RESULT.md`.
+- 동기화: 작업 브랜치에서 커밋·push 대상으로 준비. main 병합·운영 배포는 아직 하지 않음. 실제 동기화 결과는 C:/AI Projects/RESULT.md에 기록.
+- 작업자: Codex
+
 ## 2026-12-01 — gemini-frontend-design 9차 글꼴 두 벌·보조 글자 13px
 
 - 무엇: google-gemini/demolab `gemini-frontend-design` 규칙(Apache-2.0). 글꼴을 Pretendard(본문)와 Fraunces(제목) 두 벌로 줄였다(Albert Sans·JetBrains Mono 제거, 결과 코드 칸은 본문 글꼴 + 고정폭 숫자). `--duration-medium` 300ms → 240ms. 리커트 양끝 말·안내 글 등 보조 글자 12px → 13px(`--text-supporting-size`, 2xs·xs·sm 13px).
