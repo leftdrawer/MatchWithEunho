@@ -8,3 +8,7 @@
 - Apple HIG는 토큰이 정하지 않는 것만 보조한다. 터치 44px(`--target-min`), `:focus-visible` 링, `color-scheme: light dark`, `prefers-reduced-motion`, 안전 영역.
 - 한국어는 Astryx 글꼴(Albert Sans, Fraunces) 뒤에 Apple SD Gothic Neo, Pretendard, 맑은 고딕을 둔다. 글꼴 파일은 로컬이다. 문항 문구와 단일 열 흐름은 바꾸지 않는다.
 - stageshow 일러스트는 넣지 않는다. 표지는 제품 홍보 히어로가 아니라 은호의 편지다.
+
+## 2026-12-04 — 터치 중심 효과 기준
+
+사용자는 폰·태블릿을 더 많이 사용하므로 커서 추적 조명·자석 이동·포인터 기울기 같은 장식을 사용하지 않는다. 효과는 터치/클릭·선택·처리 완료 상태에서 드러나게 한다. 기본 상태 색·키보드 포커스와 실제 조작용 드래그는 유지한다.
