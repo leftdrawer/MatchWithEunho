@@ -3,7 +3,7 @@
 ## 2026-12-20 — 설문 선택 조작부 유리 질감 정돈
 
 - 사용자 지시에 따라 기존 HTML·JavaScript 구조를 유지하면서 공식 Liquid Glass 문서의 작은 조작부 원칙을 Astryx Chocolate 설문에 맞춰 적용했다. 예/아니오·이전·코드 복사 버튼만 반투명 면과 윗면 반사를 쓰고 본문 카드는 유지했다.
-- 로컬 기능 테스트 15개와 시각·레이아웃 검사 360·390·430·768·1024·1440px 6개 통과. Linux 기준 이미지는 별도 생성 후 검토한다. 관련 파일: `index.html`, `DESIGN.md`, `playwright.config.js`, `.github/workflows/test.yml`, `RESULT.md`.
+- 로컬 기능 테스트 15개와 시각·레이아웃 검사 360·390·430·768·1024·1440px 6개 통과. GitHub Actions의 Linux 기준 생성 작업 `50508831650` 성공: 기존 40장은 동일하고 새 1440px 8장만 추가했다. 관련 파일: `index.html`, `DESIGN.md`, `playwright.config.js`, `.github/workflows/test.yml`, `e2e/baselines/w1440/`, `RESULT.md`.
 - 작업자: Codex / GPT-6. 원격 동기화와 운영 반영 결과는 후속 기록에 남긴다.
 
 ## 2026-12-04 — 커서 장식 제거 운영 반영 승인
