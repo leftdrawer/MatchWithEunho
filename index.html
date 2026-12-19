@@ -115,6 +115,8 @@ html[data-astryx-theme="chocolate"]{
     var(--color-border-emphasized),
     color-mix(in srgb, var(--color-text-secondary) 48%, var(--color-background-body))
   );
+  --glass-control:color-mix(in oklab, var(--color-background-card) 84%, transparent);
+  --glass-glint:color-mix(in oklab, var(--color-background-surface) 72%, transparent);
 }
 
 *{box-sizing:border-box}
@@ -374,6 +376,24 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{border-color:var
   font:inherit;font-size:var(--font-size-lg);font-weight:var(--font-weight-semibold);color:var(--color-text-primary);
   background:var(--color-background-card);border:1px solid var(--line-strong);border-radius:var(--radius-full);
   min-height:var(--target-min);padding:var(--spacing-3) var(--spacing-5);cursor:pointer;
+}
+/* A light-catching finish belongs to the small choices, not the reading cards. */
+.yn label,.bar button.sub,.code button{
+  background:var(--color-background-card);
+  background:linear-gradient(155deg,var(--glass-glint),transparent 72%),var(--glass-control);
+  -webkit-backdrop-filter:blur(16px) saturate(1.1);
+  backdrop-filter:blur(16px) saturate(1.1);
+  box-shadow:inset 0 1px 0 var(--glass-glint);
+}
+.yn label:has(input:checked){
+  background:var(--color-accent);
+  box-shadow:none;
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+}
+@media (forced-colors:active){
+  .yn label,.bar button.sub,.code button{background:ButtonFace;color:ButtonText;border-color:ButtonText;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .yn label:has(input:checked){background:Highlight;color:HighlightText;border-color:Highlight}
 }
 .code textarea{
   height:4.5rem;margin-top:var(--spacing-3);font-family:var(--font-family-code);font-variant-numeric:tabular-nums;font-size:var(--text-supporting-size);

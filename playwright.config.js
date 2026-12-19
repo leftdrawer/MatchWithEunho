@@ -13,6 +13,7 @@ const widths = [
   { name: 'w430', width: 430, height: 932 },
   { name: 'w768', width: 768, height: 1024 },
   { name: 'w1024', width: 1024, height: 768 },
+  { name: 'w1440', width: 1440, height: 900 },
 ];
 
 export default defineConfig({

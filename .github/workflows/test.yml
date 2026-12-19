@@ -3,6 +3,12 @@ name: test
 on:
   push:
   pull_request:
+  workflow_dispatch:
+    inputs:
+      refresh_baselines:
+        description: Generate Linux visual baselines for review
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -51,6 +57,19 @@ jobs:
 
       - name: Visual regression
         run: npm run test:visual
+        if: ${{ !inputs.refresh_baselines }}
+
+      - name: Generate Linux baselines
+        run: npm run test:visual:update -- --workers=1
+        if: ${{ inputs.refresh_baselines }}
+
+      - name: Upload Linux baselines
+        if: ${{ inputs.refresh_baselines }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-linux-baselines
+          path: e2e/baselines/**/*.png
+          retention-days: 7
 
       - name: Upload visual diff
         if: failure()
