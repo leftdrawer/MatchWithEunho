@@ -1,5 +1,10 @@
 # 변경 이력 (CHANGELOG)
 
+## 2026-12-20 — 설문 디자인 운영 반영 확인
+
+- Linux 기준 반영 커밋 `00bac46`의 GitHub Actions 일반 검사 `50509465927`이 성공했다. 분리 브랜치를 `main`에 빠른 전진 병합해 `origin/main`으로 푸시했다.
+- GitHub Pages 기본 주소의 HTTP 200 응답에서 새 `--glass-control` 스타일을 다시 읽어 확인했다. 응답 수집 Worker는 변경하거나 재배포하지 않았다. 관련 파일: `RESULT.md`. 작업자: Codex / GPT-6. 원격 동기화 성공.
+
 ## 2026-12-20 — 설문 선택 조작부 유리 질감 정돈
 
 - 사용자 지시에 따라 기존 HTML·JavaScript 구조를 유지하면서 공식 Liquid Glass 문서의 작은 조작부 원칙을 Astryx Chocolate 설문에 맞춰 적용했다. 예/아니오·이전·코드 복사 버튼만 반투명 면과 윗면 반사를 쓰고 본문 카드는 유지했다.
