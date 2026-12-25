@@ -508,7 +508,7 @@ function table(rows, notes = {}) {
     const head = `<tr class="grp">
       <td><a href="/admin/${esc(rep.id)}">${name}</a>${multi ? ` <span class="cnt">${sessions.length}회</span>` : ''}</td>
       <td>${stateCell(rep)}</td>
-      <td>${rep.total ?? '—'}</td>
+      <td>${esc(rep.total ?? '—')}</td>
       <td>${esc(kst(rep.last))}</td>
     </tr>`;
     // 메모 행 — 실명 등 신원 메모. 닉네임(사람) 단위로 저장된다.
@@ -524,7 +524,7 @@ function table(rows, notes = {}) {
       return `<tr class="sub">
       <td>└ <a href="/admin/${esc(s.id)}">${esc(label)} · ${esc(t)}</a></td>
       <td>${stateCell(s)}</td>
-      <td>${s.total ?? '—'}</td>
+      <td>${esc(s.total ?? '—')}</td>
       <td>${esc(kst(s.last))} <button class="del" data-id="${esc(s.id)}" title="이 회차 삭제">✕</button></td>
     </tr>`;
     }).join('') : '';
@@ -1178,7 +1178,7 @@ function sajuBlock(s) {
   const order = ['木', '火', '土', '金', '水'];
   const wx = s.wx ? order.map(k => `${k} ${s.wx[k] || 0}`).join(' · ') : '';
   const verdict = s.raw > 0 ? '길(吉) 관계 우세' : s.raw < 0 ? '충·형 관계 우세' : '중립';
-  return `<h2>사주 궁합 (${verdict}, 원점수 ${s.raw ?? '—'})</h2>
+  return `<h2>사주 궁합 (${verdict}, 원점수 ${esc(s.raw ?? '—')})</h2>
     <div class="pill">${pillars}</div>${rels}
     <p class="wx">오행 분포: ${esc(wx)}</p>`;
 }
@@ -1334,7 +1334,7 @@ function detail(r, note = '') {
       <div class="ovbox">
         <div class="ovband ${ovCls}">${esc(ov.band)}</div>
         ${ov.score != null ? `<div class="ovscore">종합 ${ov.score}<small>/100</small></div>` : ''}
-        ${r.total != null ? `<div class="dim">설문 점수 ${r.total} (별도 산식)</div>` : ''}
+        ${r.total != null ? `<div class="dim">설문 점수 ${esc(r.total)} (별도 산식)</div>` : ''}
       </div>
     </div>
     ${noteBlock}
